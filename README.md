@@ -1,3 +1,5 @@
+<img width="568" height="1698" alt="PARKIR SEDERHANA" src="https://github.com/user-attachments/assets/01af3f5c-b87d-4cd0-bd84-6456bb22b5f4" />
+
 PROGRAM PARKIR SEDERHANA 
 
 	Program SistemParkirSederhana
