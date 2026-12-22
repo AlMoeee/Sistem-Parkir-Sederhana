@@ -3,17 +3,15 @@ package main
 import "fmt"
 
 func main() {
-	var totalPendapatan float64
+	var totalPendapatan int
 	var lanjut bool = true
 	var jumlahTransaksi int
 	jumlahTransaksi = 0
 	totalPendapatan = 0
 	
 	for lanjut == true {
-		var jenisKendaraan, durasi, tarifPerJam, tarif int
+		var jenisKendaraan, durasi, tarifPerJam, tarif, biayaTambahan, totalBayar int
 		var namaKendaraan string
-		var biayaTambahan float64
-		var totalBayar float64
 		var valid bool
 		var jawab string
 
@@ -58,7 +56,7 @@ func main() {
 		}
 
 		tarif = tarifPerJam * durasi
-		totalBayar = float64(tarif) + biayaTambahan
+		totalBayar = int(tarif) + biayaTambahan
 
 		totalPendapatan = totalPendapatan + totalBayar
 		jumlahTransaksi = jumlahTransaksi + 1
