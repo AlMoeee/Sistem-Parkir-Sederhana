@@ -4,7 +4,7 @@ PROGRAM PARKIR SEDERHANA
 
 	Program SistemParkirSederhana
 	kamus
-    	totalPendapatan, biayaTambahan, totalBayar : real
+    	totalPendapatan, biayaTambahan, totalBayar : integer
     	jumlahTransaksi, jenisKendaraan, tarifPerJam, durasi, tarif : integer
     	namaKendaraan, jawab : string
     	lanjut, valid : boolean
